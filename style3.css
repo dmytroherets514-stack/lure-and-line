@@ -1,0 +1,183 @@
+/* ================= HEADER ================= */
+
+nav {
+    display: flex;
+    align-items: center;
+    padding: 15px 30px;
+    background: white;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+/* LOGO */
+
+.logoimg {
+    width: 90px;
+}
+
+/* NAV LINKS */
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    list-style: none;
+    margin-left: auto;
+    padding: 0;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #111;
+    font-weight: bold;
+    padding: 10px 16px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    background: #1e90ff;
+    color: white;
+}
+
+/* LOGIN BUTTON */
+
+#loginBtn {
+    margin-left: 20px;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #1e90ff, #0d6efd);
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#loginBtn:hover {
+    transform: scale(1.05);
+}
+
+/* ================= LOGIN POPUP ================= */
+
+.login-popup {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.65);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 999;
+}
+
+.login-popup.active {
+    display: flex;
+}
+
+/* LOGIN BOX */
+
+.login-box {
+    background: white;
+    width: 360px;
+    padding: 35px;
+    border-radius: 20px;
+    text-align: center;
+    position: relative;
+    animation: popup 0.3s ease;
+}
+
+@keyframes popup {
+
+    from {
+        transform: scale(0.7);
+        opacity: 0;
+    }
+
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+.login-box h2 {
+    margin-bottom: 20px;
+}
+
+/* INPUTS */
+
+.login-box input {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 15px;
+    border: 2px solid #ddd;
+    border-radius: 12px;
+    outline: none;
+    box-sizing: border-box;
+}
+
+.login-box input:focus {
+    border-color: #1e90ff;
+}
+
+/* BUTTON */
+
+.login-box button {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 12px;
+    background: #1e90ff;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.login-box button:hover {
+    background: #0d6efd;
+}
+
+/* CLOSE BUTTON */
+
+#closeLogin {
+    position: absolute;
+    top: 10px;
+    right: 18px;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+
+#loginMessage {
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+P {
+    margin-left: 100px;
+    margin-right: 100px;
+}
+
+.hero-section {
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.5),
+            rgba(0, 0, 0, 0.5)),
+        url("fishing-background.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+    color: white;
+    text-align: center;
+}

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fishing Shop</title>
+  <link rel="stylesheet" href="style2.css">
+  <script src="https://cdn.emailjs.com/dist/email.min.js"></script>
+
+</head>
+
+
+
+
+
+
+</div>
+
+</div>
+
+<body>
+
+  <header>
+    <nav>
+      <img src="fishing brand.png" class="logoimg">
+
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="#">Shop</a></li>
+        <li><a href="index3.html">About</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+      <button id="loginBtn">LOGIN</button>
+
+
+      <div id="loginPopup" class="login-popup">
+        <div class="login-box">
+
+          <span id="closeLogin">&times;</span>
+
+          <h2>Login Account</h2>
+
+          <input type="text" id="name" placeholder="Enter Name">
+          <input type="password" id="password" placeholder="Enter Password">
+          <input type="date" id="dob">
+
+          <button id="submitLogin">Login</button>
+
+          <p id="loginMessage"></p>
+
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+
+    <div class="top-controls">
+      <input type="text" id="search" placeholder="Search products...">
+
+      <select id="sort">
+        <option value="default">Sort</option>
+        <option value="low">Price Low → High</option>
+        <option value="high">Price High → Low</option>
+      </select>
+    </div>
+
+
+    <div class="filters">
+      <button onclick="filterProducts('all')">All</button>
+      <button onclick="filterProducts('rods')">Rods</button>
+      <button onclick="filterProducts('lures')">Lures</button>
+      <button onclick="filterProducts('combos')">Combos</button>
+    </div>
+
+    <div id="app"></div>
+    <div id="cart" class="cart"></div>
+
+  </main>
+  <footer>
+    <img src="my footer fishing on top.png">
+  </footer>
+
+
+  <script src="script2.js"></script>
+</body>
+
+</html>
